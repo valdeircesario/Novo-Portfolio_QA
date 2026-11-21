@@ -21,13 +21,13 @@ const About: React.FC = () => {
           <div>
             <div className="prose prose-lg dark:prose-invert max-w-none">
               <p className="mb-4 text-sm sm:text-base text-gray-700 dark:text-gray-300">
-                Olá! Sou <strong className="text-orange-600 dark:text-orange-400">Valdeir Cesário Silva</strong>, estudante de Sistemas de Informação, entusiasta em desenvolvimento web, com foco na criação de soluções tecnológicas eficientes e inovadoras.
+                Olá! Sou <strong className="text-orange-600 dark:text-orange-400">Valdeir Cesário Silva</strong>, profissional de tecnologia com atuação em garantia da qualidade e interesse em desenvolvimento de software. Tenho como objetivo criar soluções confiáveis, eficientes e centradas na experiência dos usuários.
               </p>
               <p className="mb-4 text-sm sm:text-base text-gray-700 dark:text-gray-300">
-                Atualmente cursando <strong>Bacharelado em Sistemas de Informação</strong> no Instituto Federal de Goiás (7º período), busco sempre focar na experiência dos usuários, dando qualidade e serviço.
+                Sou estudante do <strong>Bacharelado em Sistemas de Informação</strong> no Instituto Federal de Goiás e estou no 7º período da graduação.
               </p>
               <p className="mb-4 text-sm sm:text-base text-gray-700 dark:text-gray-300">
-                Como <strong>estagiário na FHE POUPEX</strong>, atuo no desenvolvimento e testes de software, contribuindo para a melhoria contínua e qualidade dos sistemas. Trabalho de forma colaborativa, aplicando boas práticas de programação e testes para garantir um produto robusto e confiável.
+                Atualmente atuo na <strong>Mindify</strong>, desenvolvendo e aprimorando minhas habilidades em desenvolvimento e qualidade de software. Trabalho de forma colaborativa, aplicando boas práticas de programação e testes para entregar soluções robustas, funcionais e confiáveis.
               </p>
               <p className="text-sm sm:text-base text-gray-700 dark:text-gray-300">
                 Tenho resiliência, proatividade e estou sempre em busca de novas oportunidades para aprimorar minhas habilidades em desenvolvimento e garantia de qualidade.
@@ -60,7 +60,7 @@ const About: React.FC = () => {
               </div>
               <h3 className="text-lg sm:text-xl font-semibold mb-2 text-gray-900 dark:text-white">Experiência</h3>
               <p className="text-sm sm:text-base text-gray-700 dark:text-gray-300">
-                Estagiário na FHE POUPEX, atuando no desenvolvimento e na qualidade do software
+                Atuando na Mindify com foco no desenvolvimento e na qualidade de software
               </p>
             </Card>
             
