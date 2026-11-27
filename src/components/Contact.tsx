@@ -22,19 +22,30 @@ const Contact: React.FC = () => {
     e.preventDefault();
     
     setStatus('loading');
-    
+
+    const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+    const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+    const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
+    if (!serviceId || !templateId || !publicKey) {
+      console.error('Credenciais do EmailJS não configuradas nas variáveis de ambiente.');
+      setStatus('error');
+      setTimeout(() => setStatus('idle'), 5000);
+      return;
+    }
+
     try {
       // Enviar email usando EmailJS
       const result = await emailjs.send(
-        'service_ez3wgiv', // Service ID
-        'template_3kn6b7g', // Template ID
+        serviceId,
+        templateId,
         {
           from_name: formData.name,
           from_email: formData.email,
           subject: formData.subject,
           message: formData.message,
         },
-        'jfATqsEVSWFyMD4Tz' // Public Key
+        publicKey
       );
       
       console.log('Email enviado com sucesso:', result.text);
