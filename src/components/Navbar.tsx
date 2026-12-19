@@ -64,7 +64,7 @@ const Navbar: React.FC = () => {
             <div className="hidden lg:flex items-center space-x-3">
               <DarkModeToggle />
               <a
-                href="https://1drv.ms/b/c/47a39077082d73ae/IQA_MUqd9PCIS5QDoQ-SjoAyAdLnagdU6n5tWCYdpgGkHiw" // coloque aqui o caminho ou link do seu currículo
+                href="https://1drv.ms/b/c/47a39077082d73ae/IQDMMsoEoRDiQYXASaGX4XTIAZss7oRl5-9fYIDsXOsz6ag?e=dYmaZY" // coloque aqui o caminho ou link do seu currículo
                 download
                 target="_blank"
                 rel="noopener noreferrer"
